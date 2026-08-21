@@ -1,4 +1,4 @@
-# Hi, I'm [Kaleb Jones] 👋
+# Hi, I'm Kaleb 
 
 <!--
 **Kaleb-Daniel-Jones/Kaleb-Daniel-Jones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
