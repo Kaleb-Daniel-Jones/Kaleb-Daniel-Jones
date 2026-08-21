@@ -1,7 +1,9 @@
 # Hi, I'm Kaleb 
 
-<!--
-**Kaleb-Daniel-Jones/Kaleb-Daniel-Jones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👤 About Me
+
+Aspiring SOC Analyst currently enrolled in the Google Cybersecurity Certificate program, developing foundational proficiency in SIEM tools, threat detection, Linux, and Python automation. I actively enjoy problem-
+solving and using strong analytical skills to identify and mitigate potential threats and defend organizations from evolving digital risks. 
 
 Here are some ideas to get you started:
 
